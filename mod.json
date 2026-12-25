@@ -1,0 +1,105 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "you.keybind-changer",
+    "name": "Keybind Changer",
+    "version": "v1.0.0",
+    "developer": "You",
+    "description": "Choose your own keys for jumping, moving and level controls.",
+    "tags": [
+        "gameplay",
+        "enhancement",
+        "offline"
+    ],
+    "settings": {
+        "p1-title": {
+            "type": "title",
+            "name": "Player 1"
+        },
+        "p1-jump": {
+            "type": "keybind",
+            "name": "P1 Jump",
+            "default": [],
+            "category": "gameplay"
+        },
+        "p1-left": {
+            "type": "keybind",
+            "name": "P1 Move Left",
+            "default": [],
+            "category": "gameplay"
+        },
+        "p1-right": {
+            "type": "keybind",
+            "name": "P1 Move Right",
+            "default": [],
+            "category": "gameplay"
+        },
+        "p2-title": {
+            "type": "title",
+            "name": "Player 2"
+        },
+        "p2-jump": {
+            "type": "keybind",
+            "name": "P2 Jump",
+            "default": [],
+            "category": "gameplay"
+        },
+        "p2-left": {
+            "type": "keybind",
+            "name": "P2 Move Left",
+            "default": [],
+            "category": "gameplay"
+        },
+        "p2-right": {
+            "type": "keybind",
+            "name": "P2 Move Right",
+            "default": [],
+            "category": "gameplay"
+        },
+        "level-title": {
+            "type": "title",
+            "name": "Level Controls"
+        },
+        "restart": {
+            "type": "keybind",
+            "name": "Restart Attempt",
+            "default": [],
+            "category": "gameplay"
+        },
+        "restart-start": {
+            "type": "keybind",
+            "name": "Restart From Start",
+            "default": [],
+            "category": "gameplay"
+        },
+        "practice": {
+            "type": "keybind",
+            "name": "Toggle Practice Mode",
+            "default": [],
+            "category": "gameplay"
+        },
+        "place-checkpoint": {
+            "type": "keybind",
+            "name": "Place Checkpoint",
+            "default": [],
+            "category": "gameplay"
+        },
+        "remove-checkpoint": {
+            "type": "keybind",
+            "name": "Remove Checkpoint",
+            "default": [],
+            "category": "gameplay"
+        },
+        "pause": {
+            "type": "keybind",
+            "name": "Pause",
+            "default": [],
+            "category": "gameplay"
+        }
+    }
+}
